@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Seu primeiro vídeo animado com IA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Curso curto para fazer um vídeo animado conversando com o Claude em português, sem programar. R$ 19,90.">
+<meta property="og:url" content="https://ijad12.github.io/curso-video-ia/">
+<meta property="og:title" content="Seu primeiro vídeo animado com IA">
+<meta property="og:description" content="9 aulas curtas, guia em PDF e modelo pronto. R$ 19,90.">
+<meta property="og:image" content="https://ijad12.github.io/curso-video-ia/compartilhar.jpg">
+<link rel="icon" href="icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--azul:#1f35c9;--noite:#0b1250;--laranja:#e8622a;--ouro:#ffc62e;--creme:#fff3d6;--verde:#2d7a86}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--noite);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.cta,.preco{font-family:"Archivo Black","Arial Black",Arial,sans-serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.05;margin:0 0 20px;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 14px}
+h3{font-size:19px;line-height:1.25;margin:0 0 4px}
+p{margin:0 0 14px;max-width:62ch}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+section,footer{padding:clamp(44px,6vw,84px) max(20px,calc((100vw - 1120px)/2))}
+.cta{display:block;background:var(--ouro);color:var(--noite);text-decoration:none;text-align:center;font-size:20px;line-height:1.2;padding:19px 22px;border-radius:10px;box-shadow:0 6px 0 #b9770c;transition:transform .12s,box-shadow .12s}
+.cta:hover{transform:translateY(2px);box-shadow:0 4px 0 #b9770c}.cta:active{transform:translateY(6px);box-shadow:none}
+.cta:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--laranja);outline-offset:4px}
+.listras{height:36px;background:linear-gradient(var(--laranja) 0 33.4%,var(--ouro) 33.4% 66.7%,var(--verde) 66.7%)}
+.topo{background:var(--azul);color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,56px)}
+.topo p{font-size:19px}
+.topo{grid-template-rows:1fr auto auto 1fr;row-gap:0}.topo>div:first-child{grid-area:2/1}.fita{grid-area:1/2/5/3}.precisa{grid-area:3/1;border:2px solid #ffffff66;border-radius:12px;padding:18px 20px;margin-top:26px}
+.precisa b{color:var(--ouro)}.precisa ul{margin:8px 0 0;padding-left:20px}
+.fita{width:min(100%,350px);margin:auto}
+.fita video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;margin-bottom:20px}
+.fita small{display:block;text-align:center;margin-top:16px;font-size:15px}
+.trocas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
+.trocas img{width:100%;border-radius:12px}.trocas h3{margin-top:12px}
+.aulas{background:var(--noite);color:#fff}
+.colunas{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end}
+.aulas ol{list-style:none;margin:26px 0 0;padding:0}
+.aulas li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:14px 0;border-top:1px solid #ffffff33}
+.aulas li p{margin:0;grid-column:1;color:#cfd6ff;font-size:16px}.aulas time{color:var(--ouro);font-weight:600;font-variant-numeric:tabular-nums}
+.aulas h2~h2{margin-top:44px}.aulas .gente{max-height:560px;margin:0 auto;margin-bottom:calc(-1*clamp(44px,6vw,84px))}
+.recebe{background:var(--ouro)}
+.recebe dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:26px 0 0}
+.recebe dt{font:400 22px/1.2 "Archivo Black","Arial Black",sans-serif;margin-bottom:6px}.recebe dd{margin:0}
+.duvidas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,5vw,64px)}
+details{border-top:2px solid var(--noite);padding:4px 0}details:last-child{border-bottom:2px solid var(--noite)}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:13px 0}details p{padding-bottom:6px}
+.final{background:var(--laranja);color:var(--noite);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:32px;align-items:end;padding-bottom:0}
+.final>div{padding-bottom:clamp(44px,6vw,84px);max-width:520px}.final img{max-height:430px;margin:0 auto}
+.preco{font-size:clamp(52px,8vw,88px);line-height:1;margin:6px 0 4px}
+footer{background:var(--noite);color:#cfd6ff;font-size:15px;padding-block:32px}footer p{max-width:80ch}
+@media(max-width:800px){.topo,.colunas,.duvidas,.final{grid-template-columns:minmax(0,1fr)}.trocas{grid-template-columns:repeat(2,minmax(0,1fr))}.recebe dl{grid-template-columns:minmax(0,1fr);gap:20px}.aulas .gente{max-height:380px}.final{gap:0}.final>div{padding-bottom:28px}.final img{max-height:320px}.topo{grid-template-rows:none;row-gap:24px}.topo>div:first-child,.fita,.precisa{grid-area:auto}.precisa{margin-top:0}.fita{width:min(100%,300px)}.topo p{font-size:17px;margin-bottom:0}.topo p+p{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="topo">
+  <div>
+    <h1>Faça seu primeiro vídeo animado conversando com a IA</h1>
+    <p>Você recebe um modelo pronto e pede as mudanças em português: a história, a roupa, o lugar e a voz. Não precisa programar.</p>
+    <p>Quem ensina é o Ceifador, em aulas de cerca de 1 minuto no estilo das fitas dos anos 80.</p>
+  </div>
+  <div class="fita">
+    <video controls playsinline preload="none" poster="capa-video.jpg" src="video.mp4" aria-label="O Ceifador apresenta o curso em 30 segundos"></video>
+    <a class="cta" href="https://pay.kiwify.com.br/Kz16vsG">Quero o curso por R$ 19,90</a>
+    <small>Pagamento único: Pix, cartão ou boleto</small>
+  </div>
+  <div class="precisa"><b>Antes de comprar, veja se você tem:</b>
+      <ul><li>computador com Windows e internet (só celular não serve)</li><li>assinatura do Claude, paga à parte</li><li>celular para gravar a sua voz</li></ul></div>
+</section>
+<div class="listras"></div>
+
+<section>
+  <h2>O mesmo boneco, do jeito que você pedir</h2>
+  <p>O modelo já vem com personagens, 4 lugares, 9 rostos e efeito de fita antiga. Você escreve o que quer mudar, e o Claude muda.</p>
+  <ul class="trocas">
+    <li><img src="troca-1.jpg" width="560" height="673" loading="lazy" alt="Boneco de camisa verde em uma sala"><h3>Este é o modelo</h3></li>
+    <li><img src="troca-2.jpg" width="560" height="673" loading="lazy" alt="O mesmo boneco de camisa rosa e chapéu"><h3>Troque a roupa</h3></li>
+    <li><img src="troca-3.jpg" width="560" height="673" loading="lazy" alt="O boneco comemorando na praia"><h3>Troque o lugar</h3></li>
+    <li><img src="troca-4.jpg" width="560" height="673" loading="lazy" alt="O boneco com rosto realista e a língua para fora"><h3>Troque até a cara</h3></li>
+  </ul>
+</section>
+
+<section class="aulas"><div class="colunas"><div>
+  <h2>6 aulas, do zero ao vídeo pronto</h2>
+  <p>São 9 minutos de vídeo no total, contando as extras. O passo a passo detalhado fica no guia em PDF.</p>
+  <ol>
+    <li><h3>Preparar o computador</h3><time>1:00</time><p>Instale o necessário e abra o modelo.</p></li>
+    <li><h3>A história</h3><time>0:50</time><p>Escolha o assunto e aprove o roteiro.</p></li>
+    <li><h3>O visual</h3><time>0:48</time><p>Mude roupa, cores e cenário.</p></li>
+    <li><h3>A sua voz</h3><time>0:56</time><p>Grave no celular e coloque no vídeo.</p></li>
+    <li><h3>As correções</h3><time>0:47</time><p>Ache os erros e peça os consertos.</p></li>
+    <li><h3>Publicar</h3><time>0:58</time><p>Capa, título e legenda para YouTube e Instagram.</p></li>
+  </ol>
+  <h2>3 aulas extras</h2>
+  <ol>
+    <li><h3>Rosto realista</h3><time>1:07</time><p>Use um dos 9 rostos prontos, sem custo a mais.</p></li>
+    <li><h3>Voz clonada</h3><time>1:15</time><p>Opcional. Usa o Higgsfield, pago à parte.</p></li>
+    <li><h3>Ligar o Higgsfield ao Claude</h3><time>1:34</time><p>Opcional. Para criar voz e imagem na conversa.</p></li>
+  </ol>
+</div><img class="gente" src="ceifador.png" loading="lazy" alt="O Ceifador, de óculos e gravata, com uma vareta de professor"></div></section>
+<div class="listras"></div>
+
+<section class="recebe">
+  <h2>O que você recebe</h2>
+  <dl>
+    <div><dt>9 videoaulas</dt><dd>Seis principais e três extras, para assistir na área de alunos da Kiwify.</dd></div>
+    <div><dt>Guia do Zero em PDF</dt><dd>18 páginas ilustradas, desde a instalação do Claude, para quem nunca fez nada parecido.</dd></div>
+    <div><dt>Modelo de vídeo</dt><dd>A pasta pronta, com personagens, cenários, texturas e os pedidos para copiar e colar.</dd></div>
+  </dl>
+</section>
+
+<section class="duvidas">
+  <h2>Dúvidas antes de comprar</h2>
+  <div>
+    <details open><summary>Vou gastar mais alguma coisa?</summary><p>Sim, a assinatura do Claude, que é cobrada por mês pela própria empresa. Veja o preço atual no site do Claude antes de comprar. O Higgsfield é opcional: dá para terminar o curso sem ele.</p></details>
+    <details><summary>Funciona só com o celular?</summary><p>Não. O vídeo é feito em um computador com Windows. O celular serve para gravar a sua voz.</p></details>
+    <details><summary>Preciso saber programar ou editar vídeo?</summary><p>Não. Você escreve os pedidos em português, e o curso traz os textos prontos para copiar.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Depois do pagamento, a Kiwify envia o acesso para o e-mail usado na compra. Boleto pode demorar mais para ser confirmado.</p></details>
+    <details><summary>E se eu me arrepender?</summary><p>Você pode pedir o dinheiro de volta em até 7 dias depois da compra, como garante o Código de Defesa do Consumidor.</p></details>
+    <details><summary>Vou ganhar dinheiro com os vídeos?</summary><p>O curso não promete renda nem visualizações. Ele ensina a fazer e publicar o vídeo.</p></details>
+  </div>
+</section>
+<div class="listras"></div>
+
+<section class="final"><div>
+  <h2>Seu primeiro vídeo animado com IA</h2>
+  <p class="preco">R$ 19,90</p>
+  <p>Pagamento único. Precisa de Windows e da assinatura do Claude, paga à parte.</p>
+  <a class="cta" href="https://pay.kiwify.com.br/Kz16vsG">Quero o curso</a>
+</div><img src="ze.png" loading="lazy" alt="Boneco com rosto realista comemorando com a língua para fora"></section>
+</main>
+<footer><p>Curso independente, sem vínculo com Anthropic (Claude), Higgsfield, YouTube, Instagram ou Kiwify. As marcas pertencem aos seus donos. Os rostos mostrados são de pessoas inventadas.</p><p>Fale com a gente no <a href="https://www.instagram.com/1000_maneiras_idiotas/">Instagram @1000_maneiras_idiotas</a>.</p></footer>
+</body>
+</html>
