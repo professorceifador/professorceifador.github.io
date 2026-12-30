@@ -1,141 +1,687 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Seu primeiro vídeo animado com IA</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Curso curto para fazer um vídeo animado conversando com o Claude em português, sem programar. R$ 19,90.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== TÍTULO E DESCRIÇÃO (aparecem no Google) ===== -->
+<title>Aprenda a criar conteúdo com IA | Kit por R$ 19,90</title>
+<meta name="description" content="Aprenda a criar conteúdo com IA e conheça os caminhos para uma renda extra: e-book, 15 prompts, plano de 7 dias e bônus em vídeo. R$ 19,90.">
+<link rel="canonical" href="https://professorceifador.github.io/">
+<meta name="theme-color" content="#1F35C9">
+
+<!-- ===== COMPARTILHAMENTO NO WHATSAPP E NAS REDES ===== -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://professorceifador.github.io/">
-<meta property="og:title" content="Seu primeiro vídeo animado com IA">
-<meta property="og:description" content="9 aulas curtas, guia em PDF e modelo pronto. R$ 19,90.">
-<meta property="og:image" content="https://professorceifador.github.io/compartilhar.jpg">
-<link rel="icon" href="icone.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap">
+<meta property="og:title" content="Aprenda a criar conteúdo com IA e a transformar isso em uma renda extra">
+<meta property="og:description" content="E-book, 15 prompts prontos, checklist e plano de 7 dias. Bônus: crie seu primeiro vídeo com o Claude. R$ 19,90.">
+
+<!-- ===== ÍCONE DA ABA (caveira do Ceifador) ===== -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F35C9'/%3E%3Cpath d='M7 6h18v15h-4v6H11v-6H7z' fill='%23FFF3D6'/%3E%3Cpath d='M9 11h6v6H9zM17 11h6v6h-6zM13 22h2v5h-2zM17 22h2v5h-2z' fill='%230B1250'/%3E%3C/svg%3E">
+
+<!-- ===== FONTES ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+
+<!-- ===== PIXEL DO META (desligado) =====
+     Quando tiver o Pixel, copie o código no Gerenciador de Eventos da Meta
+     e cole logo abaixo desta linha. Os cliques nos botões já são registrados sozinhos. -->
+
+<!-- ===== GOOGLE ANALYTICS (desligado) =====
+     Quando tiver o GA4, copie a "tag do Google" (começa com G-) no Analytics
+     e cole logo abaixo desta linha. -->
+
+<!-- ===== DADOS PARA O GOOGLE: PRODUTO ===== -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Aprenda a criar conteúdo com IA e a transformar isso em uma renda extra","description":"Kit digital com e-book, 15 prompts, checklist e plano de 7 dias. Bônus: Crie Seu Primeiro Vídeo com o Claude.","brand":{"@type":"Brand","name":"Professor Ceifador"},"offers":{"@type":"Offer","price":"19.90","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://professorceifador.github.io/"}}
+</script>
+
 <style>
-:root{color-scheme:light;--azul:#1f35c9;--noite:#0b1250;--laranja:#e8622a;--ouro:#ffc62e;--creme:#fff3d6;--verde:#2d7a86}
+/* ===== CORES, FONTES E ESPAÇOS: mude aqui e a página inteira muda ===== */
+:root{
+  --azul:#1F35C9;      /* cor principal */
+  --noite:#0B1250;     /* textos e fundos escuros */
+  --amarelo:#FFC62E;   /* botões e destaques */
+  --laranja:#E8622A;   /* detalhes */
+  --verde:#2D7A86;     /* terceira listra */
+  --creme:#FFF3D6;     /* fundo claro */
+  --titulo:"Bowlby One","Arial Black",sans-serif;
+  --texto:"Figtree",Arial,sans-serif;
+  --lado:max(20px,calc((100vw - 1140px)/2));  /* margem lateral */
+  --secao:clamp(72px,10vw,136px);             /* respiro entre seções */
+  --canto:14px;                               /* arredondado dos cantos */
+}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--creme);color:var(--noite);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.cta,.preco{font-family:"Archivo Black","Arial Black",Arial,sans-serif;font-weight:400;text-wrap:balance}
-h1{font-size:clamp(34px,5vw,58px);line-height:1.05;margin:0 0 20px;letter-spacing:-.01em}
-h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 14px}
-h3{font-size:19px;line-height:1.25;margin:0 0 4px}
-p{margin:0 0 14px;max-width:62ch}
-img,video{display:block;max-width:100%;height:auto}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--noite);font:400 18px/1.6 var(--texto);overflow-x:clip}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,3.9vw,52px);line-height:1.08}
+h2{font-size:clamp(30px,4.3vw,52px);line-height:1.1}
+h3{font-size:clamp(20px,2vw,25px);line-height:1.22}
+p{margin:0;text-wrap:pretty}
 a{color:inherit}
-section,footer{padding:clamp(44px,6vw,84px) max(20px,calc((100vw - 1120px)/2))}
-.cta{display:block;background:var(--ouro);color:var(--noite);text-decoration:none;text-align:center;font-size:20px;line-height:1.2;padding:19px 22px;border-radius:10px;box-shadow:0 6px 0 #b9770c;transition:transform .12s,box-shadow .12s}
-.cta:hover{transform:translateY(2px);box-shadow:0 4px 0 #b9770c}.cta:active{transform:translateY(6px);box-shadow:none}
-.cta:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--laranja);outline-offset:4px}
-.listras{height:36px;background:linear-gradient(var(--laranja) 0 33.4%,var(--ouro) 33.4% 66.7%,var(--verde) 66.7%)}
-.topo{background:var(--azul);color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,56px)}
-.topo p{font-size:19px}
-.topo{grid-template-rows:1fr auto auto 1fr;row-gap:0}.topo>div:first-child{grid-area:2/1}.fita{grid-area:1/2/5/3}.precisa{grid-area:3/1;border:2px solid #ffffff66;border-radius:12px;padding:18px 20px;margin-top:26px}
-.precisa b{color:var(--ouro)}.precisa ul{margin:8px 0 0;padding-left:20px}
-.fita{width:min(100%,350px);margin:auto}
-.fita video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;margin-bottom:20px}
-.fita small{display:block;text-align:center;margin-top:16px;font-size:15px}
-.trocas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
-.trocas img{width:100%;border-radius:12px}.trocas h3{margin-top:12px}
-.aulas{background:var(--noite);color:#fff}
-.colunas{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end}
-.aulas ol{list-style:none;margin:26px 0 0;padding:0}
-.aulas li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:14px 0;border-top:1px solid #ffffff33}
-.aulas li p{margin:0;grid-column:1;color:#cfd6ff;font-size:16px}.aulas time{color:var(--ouro);font-weight:600;font-variant-numeric:tabular-nums}
-.aulas h2~h2{margin-top:44px}.aulas .gente{max-height:560px;margin:0 auto;margin-bottom:calc(-1*clamp(44px,6vw,84px))}
-.recebe{background:var(--ouro)}
-.recebe dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:26px 0 0}
-.recebe dt{font:400 22px/1.2 "Archivo Black","Arial Black",sans-serif;margin-bottom:6px}.recebe dd{margin:0}
-.duvidas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,5vw,64px)}
-details{border-top:2px solid var(--noite);padding:4px 0}details:last-child{border-bottom:2px solid var(--noite)}
-summary{cursor:pointer;font-weight:600;font-size:18px;padding:13px 0}details p{padding-bottom:6px}
-.final{background:var(--laranja);color:var(--noite);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:32px;align-items:end;padding-bottom:0}
-.final>div{padding-bottom:clamp(44px,6vw,84px);max-width:520px}.final img{max-height:430px;margin:0 auto}
-.preco{font-size:clamp(52px,8vw,88px);line-height:1;margin:6px 0 4px}
-footer{background:var(--noite);color:#cfd6ff;font-size:15px;padding-block:32px}footer p{max-width:80ch}
-@media(max-width:800px){.topo,.colunas,.duvidas,.final{grid-template-columns:minmax(0,1fr)}.trocas{grid-template-columns:repeat(2,minmax(0,1fr))}.recebe dl{grid-template-columns:minmax(0,1fr);gap:20px}.aulas .gente{max-height:380px}.final{gap:0}.final>div{padding-bottom:28px}.final img{max-height:320px}.topo{grid-template-rows:none;row-gap:24px}.topo>div:first-child,.fita,.precisa{grid-area:auto}.precisa{margin-top:0}.fita{width:min(100%,300px)}.topo p{font-size:17px;margin-bottom:0}.topo p+p{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+ul,ol{margin:0;padding:0;list-style:none}
+svg{display:block}
+section{padding:var(--secao) var(--lado);position:relative}
+:focus-visible{outline:4px solid var(--laranja);outline-offset:4px;border-radius:6px}
+.pula{position:absolute;left:-999px}.pula:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 16px}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:56ch}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+.cta{display:inline-block;background:var(--amarelo);color:var(--noite);font-weight:800;font-size:19px;line-height:1.25;text-align:center;text-decoration:none;padding:19px 30px;border-radius:var(--canto);box-shadow:0 6px 0 #B67A06;transition:transform .15s,box-shadow .15s,background .15s}
+.cta:hover{background:#FFD35C;transform:translateY(2px);box-shadow:0 4px 0 #B67A06}
+.cta:active{transform:translateY(6px);box-shadow:0 0 0 #B67A06}
+.cta.escuro{background:var(--noite);color:#fff;box-shadow:0 6px 0 #02051f}
+.cta.escuro:hover{background:#17207A;box-shadow:0 4px 0 #02051f}
+.cta.escuro:active{box-shadow:none}
+
+/* ===== LISTRAS DE FITA ===== */
+.listras{height:42px;background:linear-gradient(var(--laranja) 0 33.4%,var(--amarelo) 33.4% 66.7%,var(--verde) 66.7%)}
+
+/* ===== MENU ===== */
+header{position:sticky;top:0;z-index:20;background:var(--azul);color:#fff;padding:12px var(--lado);display:flex;align-items:center;gap:26px}
+.marca{display:flex;align-items:center;gap:11px;font-family:var(--titulo);font-size:17px;line-height:1.1;text-decoration:none;margin-right:auto}
+.marca svg{width:36px;height:36px;flex:none}
+header nav{display:flex;gap:26px}
+header nav a{text-decoration:none;font-weight:600;font-size:16px;padding:8px 0;border-bottom:3px solid transparent;transition:border-color .2s}
+header nav a:hover{border-color:var(--amarelo)}
+header .cta{white-space:nowrap;font-size:16px;padding:11px 18px;box-shadow:0 4px 0 #B67A06}
+
+/* ===== TOPO ===== */
+.topo{background:var(--azul);color:#fff;padding-block:clamp(36px,5vw,72px) clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4vw,64px);align-items:center;overflow:hidden}
+.topo:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff0f 0 2px,transparent 2px 56px),repeating-linear-gradient(90deg,#ffffff0f 0 2px,transparent 2px 56px);mask-image:linear-gradient(100deg,transparent 30%,#000)}
+.topo>*{position:relative}
+.topo .lead{margin:24px 0 32px}
+.topo small{display:block;margin-top:20px;font-size:16px;color:#E3E7FF}
+.tv{width:100%;max-width:520px;margin-inline:auto;overflow:visible}
+.pisca{animation:pisca 1.4s steps(2) infinite}
+.varre{animation:varre 5s linear infinite}
+.fala{animation:fala 3.2s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+.vara{animation:vara 3.2s ease-in-out infinite;transform-origin:0 100%;transform-box:fill-box}
+.rolo{animation:gira 6s linear infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pisca{50%{opacity:0}}
+@keyframes varre{from{transform:translateY(-60px)}to{transform:translateY(330px)}}
+@keyframes fala{50%{transform:translateY(-4px) rotate(1deg)}}
+@keyframes vara{50%{transform:rotate(-7deg)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* ===== NÚMEROS REAIS ===== */
+.numeros{background:var(--noite);color:#fff;padding-block:40px;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:18px clamp(28px,5vw,72px);align-items:center}
+.numeros b{display:block;font:400 clamp(34px,4.4vw,54px)/1 var(--titulo);color:var(--amarelo)}
+.numeros span{font-weight:600}
+.numeros p{font-size:16px;color:#D5DAFF;max-width:46ch;justify-self:end}
+
+/* ===== URGÊNCIA: 2027 ===== */
+.ano-novo{background:var(--amarelo);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px clamp(36px,6vw,90px);align-items:center;padding-block:clamp(60px,8vw,104px)}
+.ano-novo h2{font-size:clamp(38px,6vw,76px);line-height:1}
+.ano-novo .frase{font:400 clamp(20px,2.1vw,27px)/1.3 var(--titulo);margin:26px 0 18px;max-width:26ch;text-wrap:balance}
+.passo{background:var(--noite);color:#fff;border-radius:22px;padding:clamp(26px,3.2vw,42px)}
+.passo h3{color:var(--amarelo)}
+.passo .preco{margin:12px 0 14px;font-size:clamp(44px,4.6vw,62px)}
+.passo .cta{display:block;margin-top:26px}
+
+/* ===== DORES ===== */
+.dores{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px clamp(36px,7vw,110px);overflow:hidden}
+.dores .intro p{margin-top:22px}
+.dores li{padding:26px 0;border-top:3px solid var(--noite)}
+.dores li:last-child{border-bottom:3px solid var(--noite)}
+.dores li p{margin-top:8px;max-width:54ch}
+.enrolada{width:min(100%,330px);margin-top:36px;fill:none;stroke:var(--noite);stroke-width:7;stroke-linecap:round}
+.enrolada .fita{stroke-dasharray:1400;stroke-dashoffset:0}
+.js .enrolada .fita{stroke-dashoffset:1400;transition:stroke-dashoffset 2.4s ease-out .2s}
+.js .visto .enrolada .fita,.js .visto.enrolada .fita{stroke-dashoffset:0}
+
+/* ===== KIT: prateleira de fitas ===== */
+.kit{background:var(--azul);color:#fff}
+.kit .lead{margin-top:22px}
+.prateleira{margin:clamp(36px,5vw,60px) 0 44px;display:grid;gap:16px}
+.fita-vhs{display:grid;grid-template-columns:74px minmax(0,1fr) auto;background:#10131F;border-radius:var(--canto);overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.3,1)}
+.fita-vhs:hover{transform:translateX(14px)}
+.fita-vhs .lombo{background:var(--c);display:grid;place-items:center}
+.fita-vhs .lombo svg{width:40px;height:40px;stroke:var(--noite);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fita-vhs .rotulo{background:var(--creme);color:var(--noite);margin:14px 0;padding:18px 26px;border-radius:0 6px 6px 0}
+.fita-vhs .rotulo p{margin-top:5px;max-width:66ch;font-size:17px;line-height:1.5}
+.fita-vhs .janela{display:flex;align-items:center;gap:14px;padding:0 26px;font-weight:600;white-space:nowrap}
+.fita-vhs .janela svg{width:92px;height:44px}
+
+/* ===== BENEFÍCIOS ===== */
+.ganhos h2{max-width:20ch;margin-bottom:52px}
+.ganhos ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,4vw,56px)}
+.ganhos li svg{width:58px;height:58px;margin-bottom:18px}
+.ganhos li p{margin-top:8px}
+
+/* ===== COMO FUNCIONA ===== */
+.passos{background:var(--amarelo)}
+.passos .lead{margin-top:20px}
+.passos ol{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:6px solid var(--noite)}
+.passos li{padding:26px 24px 0 0;position:relative}
+.passos li:before{content:"";position:absolute;top:-17px;left:0;width:28px;height:28px;border-radius:50%;background:var(--creme);border:6px solid var(--noite)}
+.passos li b{display:block;font-weight:800;margin-bottom:8px}
+.passos li p{margin-top:8px;font-size:17px;line-height:1.5}
+
+/* ===== BÔNUS ===== */
+.bonus{background:var(--noite);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:44px clamp(36px,6vw,90px);align-items:center}
+.bonus h2 em{font-style:normal;color:var(--amarelo)}
+.bonus .lead{margin:22px 0 26px}
+.bonus .vem li{padding:11px 0 11px 34px;position:relative;border-top:1px solid #ffffff3d}
+.bonus .vem li:before{content:"";position:absolute;left:3px;top:18px;border:8px solid transparent;border-left:13px solid var(--laranja);border-right:0}
+.bonus .aviso{margin:26px 0 30px;font-weight:600}
+.demo{background:#fff;color:var(--noite);border-radius:22px;padding:18px}
+.demo .cena{border-radius:var(--canto);width:100%;background:#8FD3F0}
+.demo p{padding:16px 4px 12px;font-weight:600}
+.pedidos{display:flex;flex-wrap:wrap;gap:9px}
+.pedidos button{font:600 16px/1.25 var(--texto);color:var(--noite);background:var(--creme);border:2px solid var(--noite);border-radius:var(--canto);padding:11px 15px;cursor:pointer;transition:background .15s}
+.pedidos button:hover{background:#FFE3A0}
+.pedidos button[aria-pressed=true]{background:var(--amarelo)}
+.demo small{display:block;margin:14px 4px 0;font-size:15px}
+#ze-camisa,#ze-braco1,#ze-braco2{fill:var(--camisa,#E8622A);transition:fill .35s}
+.lugar{opacity:0;transition:opacity .35s}.lugar.on{opacity:1}
+#ze-chapeu{opacity:0;transform:translateY(-34px);transition:.35s cubic-bezier(.3,1.5,.5,1)}
+#ze-chapeu.on{opacity:1;transform:none}
+
+/* ===== DIFERENCIAIS ===== */
+.professor{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:40px clamp(36px,6vw,96px);align-items:end;padding-bottom:0}
+.professor>svg{width:min(100%,360px);margin:0 auto}
+.professor>div{padding-bottom:var(--secao)}
+.professor dl{margin:36px 0 0;display:grid;gap:26px}
+.professor dt{font:400 clamp(20px,2vw,25px)/1.22 var(--titulo)}
+.professor dd{margin:7px 0 0;max-width:58ch}
+
+/* ===== EXEMPLO REAL ===== */
+.real{background:var(--azul);color:#fff}
+.real .lead{margin-top:22px}
+.barras{margin:44px 0 34px;display:grid;gap:18px}
+.barras li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;font-weight:600}
+.barras i{display:flex;align-items:center;gap:14px;font-style:normal;font-family:var(--titulo);font-weight:400;font-size:20px;white-space:nowrap}
+.barras i:before{content:"";height:38px;width:calc(var(--v)*.78);background:var(--amarelo);border-radius:0 8px 8px 0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.js .barras:not(.visto) i:before{width:0}
+.real .nota{max-width:70ch}
+
+/* ===== OFERTA ===== */
+.oferta{background:var(--laranja)}
+.oferta>h2{max-width:17ch}
+.bilhete{margin-top:44px;background:var(--creme);border-radius:22px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);position:relative}
+.bilhete>div{padding:clamp(26px,4vw,52px)}
+.bilhete .paga{border-left:4px dashed var(--laranja);display:flex;flex-direction:column;justify-content:center}
+.bilhete .paga:before,.bilhete .paga:after{content:"";position:absolute;width:38px;height:38px;border-radius:50%;background:var(--laranja);margin-left:calc(-1*clamp(26px,4vw,52px) - 21px)}
+.bilhete .paga:before{top:-19px}.bilhete .paga:after{bottom:-19px}
+.bilhete li{padding:12px 0 12px 38px;border-bottom:1px solid #0b125033;position:relative}
+.bilhete li:before{content:"";position:absolute;left:4px;top:17px;width:18px;height:9px;border:solid var(--verde);border-width:0 0 5px 5px;transform:rotate(-45deg)}
+.bilhete h3+ul{margin:12px 0 30px}.bilhete ul:last-child{margin-bottom:0}
+.preco{font:400 clamp(46px,4.7vw,66px)/1 var(--titulo);white-space:nowrap;margin:4px 0 8px}
+.bilhete .cta{margin:26px 0 22px}
+.garantia{display:flex;gap:14px;font-size:16px;line-height:1.5}
+.garantia svg{width:42px;flex:none;height:46px}
+
+/* ===== PERGUNTAS ===== */
+.perguntas{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px clamp(36px,6vw,96px)}
+.perguntas .intro p{margin-top:20px}
+details{border-top:3px solid var(--noite)}
+details:last-child{border-bottom:3px solid var(--noite)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;font-weight:800;font-size:19px;line-height:1.35;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;border:9px solid transparent;border-left:14px solid var(--laranja);border-right:0;transition:transform .2s}
+details[open] summary:after{transform:rotate(90deg)}
+details p{padding:0 40px 22px 0;max-width:66ch}
+
+/* ===== CHAMADA FINAL E RODAPÉ ===== */
+.final{background:var(--azul);color:#fff;overflow:hidden}
+.final>svg{position:absolute;right:var(--lado);bottom:-70px;width:clamp(230px,27vw,350px)}
+.final h2{max-width:20ch}
+.final .lead{margin:22px 0 34px}
+footer{background:var(--noite);color:#D5DAFF;padding:44px var(--lado) 120px;font-size:16px;display:grid;gap:14px}
+footer p{max-width:86ch}
+
+/* ===== BOTÕES FIXOS ===== */
+.duvidas{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:999px;padding:12px;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;transition:transform .25s,background .2s}
+.duvidas span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.duvidas:hover span,.duvidas:focus-visible span{position:static;width:auto;height:auto;clip-path:none}
+.duvidas:hover{background:var(--amarelo)}
+.duvidas svg{width:28px;height:28px}
+.barra{display:none}
+
+/* ===== ELEMENTOS QUE SURGEM AO ROLAR ===== */
+.js .surge{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.3,1)}
+.js .surge.visto{opacity:1;transform:none}
+
+/* ===== TABLET ===== */
+@media(max-width:960px){
+  header nav{display:none}
+  .topo,.ano-novo,.dores,.bonus,.perguntas{grid-template-columns:minmax(0,1fr)}
+  .tv{max-width:440px}
+  .numeros{grid-template-columns:auto auto}.numeros p{grid-column:1/-1;justify-self:start;max-width:62ch}
+  .enrolada{display:none}
+  .final{padding-bottom:300px}.final>svg{right:auto;left:var(--lado);width:240px;bottom:-30px}
+  .fita-vhs .janela svg{display:none}
+  .ganhos ul,.passos ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passos ol{border-top:0;gap:36px 0}
+  .passos li{border-top:6px solid var(--noite)}
+  .passos li:before{top:-17px}
+  .bilhete{grid-template-columns:minmax(0,1fr)}
+  .bilhete .paga{border-left:0;border-top:4px dashed var(--laranja);position:relative}
+  .bilhete .paga:before,.bilhete .paga:after{margin:0;top:-21px;bottom:auto}
+  .bilhete .paga:before{left:-19px}.bilhete .paga:after{right:-19px}
+  .demo{max-width:560px}
+}
+/* ===== CELULAR ===== */
+@media(max-width:640px){
+  body{font-size:17px}
+  .listras{height:30px}
+  header{padding-block:10px;gap:12px}.marca{font-size:15px}
+  header .cta{font-size:15px;padding:10px 14px}
+  .topo .cta,.kit>.cta,.bonus .cta,.final .cta,.bilhete .cta{display:block}
+  .numeros{gap:18px 26px}.numeros span{font-size:15px;line-height:1.3;display:block}
+  .fita-vhs{grid-template-columns:56px minmax(0,1fr)}
+  .fita-vhs:hover{transform:none}
+  .fita-vhs .rotulo{padding:16px 18px;margin:10px 10px 0 0}
+  .fita-vhs .janela{grid-column:2;padding:8px 18px 12px;font-size:15px}
+  .fita-vhs .lombo{grid-row:1/3}.fita-vhs .lombo svg{width:32px;height:32px}
+  .ganhos ul,.passos ol{grid-template-columns:minmax(0,1fr);gap:36px}
+  .professor{grid-template-columns:minmax(0,1fr);padding-bottom:0}
+  .professor>div{padding-bottom:0}.professor>svg{order:2;width:250px}
+  .barras li{grid-template-columns:minmax(0,1fr);gap:5px}
+  .barras i:before{height:28px;width:calc(var(--v)*.68)}
+  details p{padding-right:0}
+  footer{padding-bottom:170px}
+  .barra{display:block;position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--noite);padding:11px 14px calc(15px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+  .barra .cta{display:block;font-size:17px;padding:14px;box-shadow:0 4px 0 #B67A06}
+  .rolou .barra{transform:none;visibility:visible}
+  .duvidas{padding:8px;right:14px;bottom:14px}
+  .rolou .duvidas{transform:translateY(-78px)}
+}
+/* ===== PARA QUEM PREFERE MENOS MOVIMENTO ===== */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
-<main>
+<script>document.documentElement.classList.add('js')</script>
+<a class="pula" href="#conteudo">Ir para o conteúdo</a>
+
+<!-- ===== DESENHOS REUTILIZADOS (o Ceifador, feito em código) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cabeca" viewBox="0 0 120 124">
+    <path d="M60 0 94 12 114 46 112 100 92 124H28L8 100 6 46 26 12Z" fill="#33285A"/>
+    <path d="M60 0 94 12 114 46 112 100 92 124 88 60 60 22Z" fill="#251C46"/>
+    <path d="M60 0 26 12 6 46 24 52 60 22Z" fill="#463878"/>
+    <path d="M60 16 88 30 98 58 94 100 80 114H40L26 100 22 58 32 30Z" fill="#0B0820"/>
+    <path d="M34 36 60 28 86 36 90 74 78 84V104H42V84L30 74Z" fill="#F3E7C4"/>
+    <path d="M60 28 86 36 90 74 78 84V104H60Z" fill="#DFCFA4"/>
+    <path d="M29 44H57V69H29ZM63 44H91V69H63Z" fill="#1B1430"/>
+    <path d="M33 48H53V65H33ZM67 48H87V65H67Z" fill="#08061A"/>
+    <path d="M56 52H64V57H56Z" fill="#1B1430"/>
+    <path d="M40 53H47V60H40ZM73 53H80V60H73Z" fill="#FF4A3A"/>
+    <path d="M60 70 65 79H55Z" fill="#0B0820"/>
+    <path d="M49 88H52V104H49ZM58.500 88H61.500V104H58.500ZM68 88H71V104H68Z" fill="#0B0820"/>
+    <path d="M70 31 84 37 82 42 68 36Z" fill="#FFC62E"/>
+  </symbol>
+  <symbol id="corpo" viewBox="0 0 220 230">
+    <path d="M66 0H154L178 26 170 96 206 216 176 230 150 214 110 230 70 214 44 230 14 216 50 96 42 26Z" fill="#33285A"/>
+    <path d="M110 0H154L178 26 170 96 206 216 176 230 150 214 110 230Z" fill="#251C46"/>
+    <path d="M66 0 42 26 50 96 74 90 84 0Z" fill="#463878"/>
+    <path d="M94 0H126V72L110 84 94 72Z" fill="#E8622A"/>
+    <path d="M94 14H126V24H94ZM94 36H126V46H94ZM94 58H126V68H94Z" fill="#FFC62E"/>
+    <path d="M48 92H172V104H48Z" fill="#FFC62E"/><path d="M128 104H142L146 150 134 158Z" fill="#D99A10"/>
+    <path d="M90 124 78 212M150 160 166 206" stroke="#463878" stroke-width="4"/>
+  </symbol>
+</svg>
+
+<!-- ===== MENU DO TOPO ===== -->
+<header>
+  <a class="marca" href="#conteudo">
+    <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#cabeca"/></svg>Professor Ceifador
+  </a>
+  <nav aria-label="Seções da página">
+    <a href="#kit">O kit</a><a href="#plano">Plano de 7 dias</a><a href="#bonus">Bônus</a><a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="cta" data-compra="menu" href="https://pay.kiwify.com.br/Kz16vsG">Quero o kit</a>
+</header>
+
+<main id="conteudo">
+
+<!-- ===== TOPO ===== -->
 <section class="topo">
   <div>
-    <h1>Faça seu primeiro vídeo animado conversando com a IA</h1>
-    <p>Você recebe um modelo pronto e pede as mudanças em português: a história, a roupa, o lugar e a voz. Não precisa programar.</p>
-    <p>Quem ensina é o Ceifador, em aulas de cerca de 1 minuto no estilo das fitas dos anos 80.</p>
+    <h1>Aprenda a criar conteúdo com IA e a transformar isso em uma renda extra</h1>
+    <p class="lead">Um kit para quem está começando do zero: você escolhe a ideia, orienta a inteligência artificial e publica seus dois primeiros vídeos seguindo um plano de 7 dias. Mesmo sem mostrar o rosto.</p>
+    <a class="cta" data-compra="topo" href="https://pay.kiwify.com.br/Kz16vsG">Quero começar por R$ 19,90</a>
+    <small>7 dias de garantia incondicional</small>
   </div>
-  <div class="fita">
-    <video controls playsinline preload="none" poster="capa-video.jpg" src="video.mp4" aria-label="O Ceifador apresenta o curso em 30 segundos"></video>
-    <a class="cta" href="https://pay.kiwify.com.br/Kz16vsG">Quero o curso por R$ 19,90</a>
-    <small>Pagamento único: Pix, cartão ou boleto</small>
-  </div>
-  <div class="precisa"><b>Antes de comprar, veja se você tem:</b>
-      <ul><li>computador com Windows e internet (só celular não serve)</li><li>assinatura do Claude, paga à parte</li><li>celular para gravar a sua voz</li></ul></div>
+
+  <!-- TV de tubo com o Ceifador dando aula -->
+  <svg class="tv" viewBox="0 0 520 500" role="img" aria-label="Ilustração: o Ceifador dá aula dentro de uma TV antiga, ao lado de duas fitas de vídeo">
+    <defs><clipPath id="tela"><rect x="52" y="78" width="336" height="284" rx="26"/></clipPath></defs>
+    <path d="M190 34 122 -26M230 34 312 -34" stroke="#0B1250" stroke-width="8" stroke-linecap="round"/><circle cx="122" cy="-26" r="9" fill="#FFC62E"/><circle cx="312" cy="-34" r="9" fill="#FFC62E"/>
+    <path d="M150 34H270L286 52H134Z" fill="#0B1250"/>
+    <rect x="16" y="46" width="488" height="350" rx="30" fill="#C74E1C"/>
+    <rect x="16" y="46" width="488" height="334" rx="30" fill="#E8622A"/>
+    <rect x="36" y="62" width="368" height="316" rx="36" fill="#0B1250"/>
+    <g clip-path="url(#tela)">
+      <rect x="52" y="78" width="336" height="284" fill="#2D7A86"/>
+      <path d="M52 78H388V230H52Z" fill="#FFC62E"/><circle cx="142" cy="214" r="76" fill="#FFF3D6"/>
+      <path d="M52 230H388V252H52Z" fill="#E8622A"/>
+      <path d="M52 274H388M52 304H388M52 338H388M220 252 60 362M220 252 150 362M220 252 290 362M220 252 388 350" stroke="#ffffff5c" stroke-width="3"/>
+      <!-- lousa -->
+      <rect x="70" y="142" width="132" height="102" rx="5" fill="#0B1250"/><rect x="78" y="150" width="116" height="86" fill="#17424A"/>
+      <path d="M92 170H150M92 190H176M92 210H138" stroke="#FFF3D6" stroke-width="7" stroke-linecap="round"/><path d="M160 204 168 213 184 194" stroke="#FFC62E" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Ceifador -->
+      <g class="fala">
+        <use href="#corpo" x="206" y="218" width="172" height="180"/>
+        <path d="M244 240 214 270 196 256 188 268 214 296 258 270Z" fill="#33285A"/>
+        <path d="M336 240 368 272 362 306 344 302 346 280 322 262Z" fill="#251C46"/>
+        <use href="#cabeca" x="238" y="116" width="110" height="114"/>
+        <g class="vara"><path d="M190 262 142 186" stroke="#7A4A12" stroke-width="6" stroke-linecap="round"/><path d="M182 254 196 248 204 264 190 272Z" fill="#F3E7C4"/></g>
+      </g>
+      <!-- marcações de fita -->
+      <g fill="#fff" stroke="#0B1250" stroke-width="5" paint-order="stroke" font-family="Figtree,Arial" font-weight="800" font-size="19"><path class="pisca" d="M72 98 88 107 72 116Z"/><text x="96" y="114">PLAY</text><text id="contador" x="286" y="114">0:00:01</text></g>
+      <rect class="varre" x="52" y="60" width="336" height="16" fill="#ffffff30"/>
+      <path d="M52 78H200L112 362H52Z" fill="#ffffff14"/>
+    </g>
+    <!-- botões da TV -->
+    <circle cx="453" cy="116" r="28" fill="#0B1250"/><path d="M453 94V116" stroke="#FFC62E" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="453" cy="188" r="22" fill="#0B1250"/><path d="M453 188 467 178" stroke="#FFC62E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M430 240H476M430 258H476M430 276H476M430 294H476M430 312H476M430 330H476" stroke="#0B1250" stroke-width="7" stroke-linecap="round"/>
+    <!-- fitas -->
+    <g transform="translate(18 388) rotate(-3 120 50)">
+      <rect width="262" height="104" rx="9" fill="#10131F"/><rect x="14" y="12" width="234" height="38" rx="4" fill="#FFF3D6"/><rect x="14" y="42" width="234" height="8" fill="#E8622A"/>
+      <text x="26" y="36" font-family="Bowlby One,Arial Black" font-size="18" fill="#0B1250">KIT CRIADOR IA</text>
+      <rect x="34" y="60" width="194" height="34" rx="17" fill="#2A3048"/><g class="rolo"><circle cx="66" cy="77" r="13" fill="#FFF3D6"/><path d="M66 66V88M55 77H77" stroke="#10131F" stroke-width="4"/></g><g class="rolo"><circle cx="196" cy="77" r="13" fill="#FFF3D6"/><path d="M196 66V88M185 77H207" stroke="#10131F" stroke-width="4"/></g>
+    </g>
+    <g transform="translate(262 402) rotate(4 110 40)">
+      <rect width="232" height="92" rx="9" fill="#10131F"/><rect x="12" y="11" width="208" height="34" rx="4" fill="#FFC62E"/>
+      <text x="22" y="34" font-family="Bowlby One,Arial Black" font-size="16" fill="#0B1250">BÔNUS EM VÍDEO</text>
+      <rect x="30" y="54" width="172" height="29" rx="14" fill="#2A3048"/><circle cx="58" cy="68" r="11" fill="#FFF3D6"/><circle cx="174" cy="68" r="11" fill="#FFF3D6"/><path d="M58 59V77M49 68H67M174 59V77M165 68H183" stroke="#10131F" stroke-width="3.500"/>
+    </g>
+  </svg>
 </section>
 <div class="listras"></div>
 
-<section>
-  <h2>O mesmo boneco, do jeito que você pedir</h2>
-  <p>O modelo já vem com personagens, 4 lugares, 9 rostos e efeito de fita antiga. Você escreve o que quer mudar, e o Claude muda.</p>
-  <ul class="trocas">
-    <li><img src="troca-1.jpg" width="560" height="673" loading="lazy" alt="Boneco de camisa verde em uma sala"><h3>Este é o modelo</h3></li>
-    <li><img src="troca-2.jpg" width="560" height="673" loading="lazy" alt="O mesmo boneco de camisa rosa e chapéu"><h3>Troque a roupa</h3></li>
-    <li><img src="troca-3.jpg" width="560" height="673" loading="lazy" alt="O boneco comemorando na praia"><h3>Troque o lugar</h3></li>
-    <li><img src="troca-4.jpg" width="560" height="673" loading="lazy" alt="O boneco com rosto realista e a língua para fora"><h3>Troque até a cara</h3></li>
+<!-- ===== NÚMEROS REAIS (atualize quando quiser, sempre com a data) ===== -->
+<section class="numeros" aria-label="Números da nossa página">
+  <div><b>5.595</b><span>seguidores no Instagram</span></div>
+  <div><b>155 mil</b><span>visualizações em um só Reel</span></div>
+  <p>É a nossa página, a 1000 Maneiras Idiotas de Morrer, na virada de 28 para 29/12/2026, com 4 Reels publicados. Mostra o que fizemos, e não garante o seu resultado.</p>
+</section>
+
+<!-- ===== URGÊNCIA: 2027 ===== -->
+<section class="ano-novo">
+  <div class="surge">
+    <h2>2027 ESTÁ AÍ</h2>
+    <p class="frase">O futuro não é de quem apenas observa. É de quem aprende a criar.</p>
+    <p class="lead">A IA está mudando as possibilidades de produção de conteúdo. Você pode começar a explorar esse universo hoje.</p>
+  </div>
+  <div class="passo surge">
+    <h3>SEU PRIMEIRO PASSO</h3>
+    <p class="preco">R$ 19,90</p>
+    <p>Aprenda a criar conteúdo com inteligência artificial e desenvolva seu próprio projeto digital.</p>
+    <a class="cta" data-compra="2027" href="https://pay.kiwify.com.br/Kz16vsG">Quero dar o primeiro passo</a>
+  </div>
+</section>
+
+<!-- ===== DORES ===== -->
+<section class="dores">
+  <div class="intro surge">
+    <h2>Todo mundo fala de IA. Ninguém diz por onde começar.</h2>
+    <p class="lead">Se você já abriu uma inteligência artificial, escreveu um pedido e recebeu um texto sem graça, a culpa não é sua. Faltou um caminho.</p>
+    <svg class="enrolada" viewBox="0 0 330 150" aria-hidden="true"><path class="fita" d="M8 120C60 120 70 30 118 34S150 124 104 122 74 52 140 40 236 60 214 104 146 128 170 74 262 10 300 48 262 126 322 120"/></svg>
+  </div>
+  <ul>
+    <li class="surge"><h3>“Vejo muita coisa e me perco”</h3><p>Uma dica aqui, uma ferramenta nova ali. No fim do dia, nada publicado.</p></li>
+    <li class="surge"><h3>“Tenho vergonha de aparecer”</h3><p>Dá para criar com imagens, animação ou só com as mãos na mesa. O kit compara três jeitos de fazer isso.</p></li>
+    <li class="surge"><h3>“Não levo jeito para tecnologia”</h3><p>Se você manda mensagem no celular, já sabe conversar com a IA. O kit mostra o que pedir e como corrigir.</p></li>
+    <li class="surge"><h3>“Começo e desisto”</h3><p>Aqui é uma tarefa por dia, com tempo estimado e um plano para quando travar.</p></li>
   </ul>
 </section>
 
-<section class="aulas"><div class="colunas"><div>
-  <h2>6 aulas, do zero ao vídeo pronto</h2>
-  <p>São 9 minutos de vídeo no total, contando as extras. O passo a passo detalhado fica no guia em PDF.</p>
-  <ol>
-    <li><h3>Preparar o computador</h3><time>1:00</time><p>Instale o necessário e abra o modelo.</p></li>
-    <li><h3>A história</h3><time>0:50</time><p>Escolha o assunto e aprove o roteiro.</p></li>
-    <li><h3>O visual</h3><time>0:48</time><p>Mude roupa, cores e cenário.</p></li>
-    <li><h3>A sua voz</h3><time>0:56</time><p>Grave no celular e coloque no vídeo.</p></li>
-    <li><h3>As correções</h3><time>0:47</time><p>Ache os erros e peça os consertos.</p></li>
-    <li><h3>Publicar</h3><time>0:58</time><p>Capa, título e legenda para YouTube e Instagram.</p></li>
-  </ol>
-  <h2>3 aulas extras</h2>
-  <ol>
-    <li><h3>Rosto realista</h3><time>1:07</time><p>Use um dos 9 rostos prontos, sem custo a mais.</p></li>
-    <li><h3>Voz clonada</h3><time>1:15</time><p>Opcional. Usa o Higgsfield, pago à parte.</p></li>
-    <li><h3>Ligar o Higgsfield ao Claude</h3><time>1:34</time><p>Opcional. Para criar voz e imagem na conversa.</p></li>
-  </ol>
-</div><img class="gente" src="ceifador.png" loading="lazy" alt="O Ceifador, de óculos e gravata, com uma vareta de professor"></div></section>
-<div class="listras"></div>
-
-<section class="recebe">
-  <h2>O que você recebe</h2>
-  <dl>
-    <div><dt>9 videoaulas</dt><dd>Seis principais e três extras, para assistir na área de alunos da Kiwify.</dd></div>
-    <div><dt>Guia do Zero em PDF</dt><dd>18 páginas ilustradas, desde a instalação do Claude, para quem nunca fez nada parecido.</dd></div>
-    <div><dt>Modelo de vídeo</dt><dd>A pasta pronta, com personagens, cenários, texturas e os pedidos para copiar e colar.</dd></div>
-  </dl>
+<!-- ===== O KIT ===== -->
+<section class="kit" id="kit">
+  <h2 class="surge">Quatro fitas para sair da ideia e chegar ao vídeo publicado</h2>
+  <p class="lead surge">Você recebe tudo em PDF, pronto para ler no celular. Cada material tem uma função, então nada de se perder outra vez.</p>
+  <ul class="prateleira">
+    <li class="fita-vhs surge" style="--c:var(--laranja)">
+      <div class="lombo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10C15 6 9 6 5 7v24c4-1 10-1 15 3 5-4 11-4 15-3V7c-4-1-10-1-15 3zM20 10v24"/></svg></div>
+      <div class="rotulo"><h3>E-book: Ganhe Dinheiro Criando Conteúdo com IA</h3><p>Do tema aos caminhos de renda: achar uma ideia, criar, publicar, ler os números e saber o que cada forma de ganhar dinheiro exige.</p></div>
+      <div class="janela"><svg viewBox="0 0 92 44" aria-hidden="true"><rect width="92" height="44" rx="22" fill="#2A3048"/><circle cx="24" cy="22" r="13" fill="#FFF3D6"/><circle cx="68" cy="22" r="13" fill="#FFF3D6"/></svg>27 páginas</div>
+    </li>
+    <li class="fita-vhs surge" style="--c:var(--amarelo)">
+      <div class="lombo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 7h30v21H18l-8 7v-7H5zM12 15h16M12 21h10"/></svg></div>
+      <div class="rotulo"><h3>Biblioteca com 15 prompts</h3><p>Prompt é o pedido que você faz para a IA. São 15 prontos para copiar e completar, da escolha do tema à legenda, com perguntas para avaliar cada resposta.</p></div>
+      <div class="janela"><svg viewBox="0 0 92 44" aria-hidden="true"><rect width="92" height="44" rx="22" fill="#2A3048"/><circle cx="24" cy="22" r="13" fill="#FFF3D6"/><circle cx="68" cy="22" r="13" fill="#FFF3D6"/></svg>33 páginas</div>
+    </li>
+    <li class="fita-vhs surge" style="--c:#5FB4BF">
+      <div class="lombo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 6h24v29H8zM13 15l3 3 5-6M24 16h4M13 26l3 3 5-6M24 27h4"/></svg></div>
+      <div class="rotulo"><h3>Checklist de implementação</h3><p>Para marcar o que já fez e ver, na hora, o que falta antes de publicar.</p></div>
+      <div class="janela"><svg viewBox="0 0 92 44" aria-hidden="true"><rect width="92" height="44" rx="22" fill="#2A3048"/><circle cx="24" cy="22" r="13" fill="#FFF3D6"/><circle cx="68" cy="22" r="13" fill="#FFF3D6"/></svg>9 páginas</div>
+    </li>
+    <li class="fita-vhs surge" style="--c:var(--creme)">
+      <div class="lombo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 9h28v25H6zM6 17h28M13 5v8M27 5v8M13 24h4M21 24h4M13 29h4"/></svg></div>
+      <div class="rotulo"><h3>Plano de ação de 7 dias</h3><p>O que fazer em cada dia, quanto tempo leva e o que tentar se você travar.</p></div>
+      <div class="janela"><svg viewBox="0 0 92 44" aria-hidden="true"><rect width="92" height="44" rx="22" fill="#2A3048"/><circle cx="24" cy="22" r="13" fill="#FFF3D6"/><circle cx="68" cy="22" r="13" fill="#FFF3D6"/></svg>10 páginas</div>
+    </li>
+  </ul>
+  <a class="cta" data-compra="kit" href="https://pay.kiwify.com.br/Kz16vsG">Quero as quatro fitas e o bônus</a>
 </section>
 
-<section class="duvidas">
-  <h2>Dúvidas antes de comprar</h2>
+<!-- ===== BENEFÍCIOS ===== -->
+<section class="ganhos">
+  <h2 class="surge">O que muda quando você sabe o que pedir</h2>
+  <ul>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC62E"/><circle cx="24" cy="24" r="11" fill="#FFF3D6"/><path d="M39 39 53 53" stroke="#0B1250" stroke-width="9" stroke-linecap="round"/></svg><h3>Testa a ideia antes</h3><p>Você dá nota para cada tema e só gasta sua semana com o que tem sinal de interesse.</p></li>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M3 6H55V40H27L13 54V40H3Z" fill="#1F35C9"/><path d="M14 18H44M14 28H34" stroke="#FFF3D6" stroke-width="5" stroke-linecap="round"/></svg><h3>Não trava na tela em branco</h3><p>Abre a biblioteca, escolhe o pedido e completa com o seu assunto.</p></li>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M29 3 53 12V30C53 43 42 51 29 56 16 51 5 43 5 30V12Z" fill="#2D7A86"/><path d="M17 29 26 38 42 20" fill="none" stroke="#FFF3D6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Percebe quando a IA erra</h3><p>Aprende a conferir fatos e a pedir correção, em vez de publicar qualquer resposta.</p></li>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M4 12H54V46H4Z" fill="#E8622A"/><path d="M23 20 39 29 23 38Z" fill="#FFF3D6"/><path d="M14 53H44" stroke="#0B1250" stroke-width="6" stroke-linecap="round"/></svg><h3>Publica sem aparecer</h3><p>Conhece três rotas para criar vídeos e escolhe a que combina com você.</p></li>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M5 34H16V54H5ZM23 22H34V54H23ZM41 6H52V54H41Z" fill="#1F35C9"/><path d="M4 24 20 13 30 16 44 3" stroke="#E8622A" stroke-width="5" fill="none" stroke-linecap="round"/></svg><h3>Entende os números</h3><p>Sabe onde as pessoas saem do vídeo e o que mudar no próximo.</p></li>
+    <li class="surge"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M29 55V27M29 34 11 18M29 30 47 14" stroke="#0B1250" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="10" cy="15" r="9" fill="#E8622A"/><circle cx="48" cy="12" r="9" fill="#FFC62E"/><circle cx="29" cy="22" r="9" fill="#2D7A86"/></svg><h3>Enxerga os caminhos de renda</h3><p>Compara afiliados, produtos, anúncios e outros modelos, com regras e custos na mesa.</p></li>
+  </ul>
+</section>
+
+<!-- ===== COMO FUNCIONA ===== -->
+<section class="passos" id="plano">
+  <h2 class="surge">Da ideia aos dois primeiros vídeos, em 7 dias</h2>
+  <p class="lead surge">Os tempos são estimativas para quem usa o celular. Perdeu um dia? Continue de onde parou.</p>
+  <ol>
+    <li class="surge"><b>Dias 1 e 2 · 2 horas</b><h3>Ache a sua ideia</h3><p>Escolha um tema com nota e descubra como ser diferente do que já existe.</p></li>
+    <li class="surge"><b>Dia 3 · 1 h 30</b><h3>Crie a página</h3><p>Nome, foto, cores e uma descrição que explica tudo em poucos segundos.</p></li>
+    <li class="surge"><b>Dias 4 e 5 · 3 h 30</b><h3>Escreva e produza</h3><p>Três roteiros conferidos e o primeiro vídeo montado, com legenda e capa.</p></li>
+    <li class="surge"><b>Dias 6 e 7 · 3 horas</b><h3>Publique e aprenda</h3><p>Dois vídeos no ar e um calendário para as próximas quatro semanas.</p></li>
+  </ol>
+</section>
+<div class="listras"></div>
+
+<!-- ===== BÔNUS ===== -->
+<section class="bonus" id="bonus">
   <div>
-    <details open><summary>Vou gastar mais alguma coisa?</summary><p>Sim, a assinatura do Claude, que é cobrada por mês pela própria empresa. Veja o preço atual no site do Claude antes de comprar. O Higgsfield é opcional: dá para terminar o curso sem ele.</p></details>
-    <details><summary>Funciona só com o celular?</summary><p>Não. O vídeo é feito em um computador com Windows. O celular serve para gravar a sua voz.</p></details>
-    <details><summary>Preciso saber programar ou editar vídeo?</summary><p>Não. Você escreve os pedidos em português, e o curso traz os textos prontos para copiar.</p></details>
-    <details><summary>Como recebo o acesso?</summary><p>Depois do pagamento, a Kiwify envia o acesso para o e-mail usado na compra. Boleto pode demorar mais para ser confirmado.</p></details>
-    <details><summary>E se eu me arrepender?</summary><p>Você pode pedir o dinheiro de volta em até 7 dias depois da compra, como garante o Código de Defesa do Consumidor.</p></details>
-    <details><summary>Vou ganhar dinheiro com os vídeos?</summary><p>O curso não promete renda nem visualizações. Ele ensina a fazer e publicar o vídeo.</p></details>
+    <h2 class="surge">Bônus: <em>Crie Seu Primeiro Vídeo com o Claude</em></h2>
+    <p class="lead surge">Um vídeo animado em 3D, com cara de videogame antigo, feito em uma conversa em português. Você pede, o Claude (uma IA) monta. Sem programar.</p>
+    <ul class="vem surge">
+      <li><b>9 videoaulas</b> de cerca de 1 minuto com o Ceifador</li>
+      <li><b>Guia ilustrado</b> de 27 páginas, um passo por vez</li>
+      <li><b>Modelo pronto</b>, com personagens, 4 lugares e 9 rostos</li>
+    </ul>
+    <p class="aviso surge">O bônus é liberado no 8º dia após a compra, logo depois do seu plano de 7 dias. <a href="#requisitos">Veja o que você precisa para usar</a>.</p>
+    <a class="cta" data-compra="bonus" href="https://pay.kiwify.com.br/Kz16vsG">Quero o kit com o bônus</a>
+  </div>
+  <!-- Demonstração: a pessoa clica no pedido e o boneco muda -->
+  <div class="demo surge">
+    <svg class="cena" viewBox="0 0 480 330" role="img" aria-label="Ilustração de um boneco que muda conforme o pedido escolhido">
+      <g class="lugar on" id="lugar-sala"><path d="M0 0H480V230H0Z" fill="#5FB4BF"/><path d="M0 0H40V230H0ZM80 0H120V230H80ZM160 0H200V230H160ZM240 0H280V230H240ZM320 0H360V230H320ZM400 0H440V230H400Z" fill="#7CC6CF"/><path d="M0 230H480V330H0Z" fill="#B5662F"/><path d="M0 262H480M0 298H480" stroke="#8E4B1E" stroke-width="4"/><rect x="52" y="46" width="96" height="78" fill="#FFF3D6" stroke="#0B1250" stroke-width="7"/><path d="M58 118 88 80 108 100 122 86 142 118Z" fill="#2D7A86"/><path d="M356 170H452V262H356Z" fill="#1F35C9"/><path d="M340 196H372V270H340ZM436 196H468V270H436Z" fill="#17289B"/></g>
+      <g class="lugar" id="lugar-praia"><path d="M0 0H480V170H0Z" fill="#8FD3F0"/><circle cx="82" cy="66" r="36" fill="#FFC62E"/><path d="M0 156H480V226H0Z" fill="#1E7FB8"/><path d="M0 184H130M170 200H330M350 176H480" stroke="#BEE8F5" stroke-width="5"/><path d="M0 222 180 210 480 226V330H0Z" fill="#F2D08A"/><path d="M400 262C398 200 404 150 420 104" stroke="#8E4B1E" stroke-width="16" fill="none"/><path d="M420 104 352 88 386 72ZM420 104 366 134 362 104ZM420 104 476 78 440 66ZM420 104 480 138 472 100ZM420 104 412 48 392 66Z" fill="#2F8F4E"/></g>
+      <g class="lugar" id="lugar-cemiterio"><path d="M0 0H480V210H0Z" fill="#33285A"/><circle cx="396" cy="62" r="34" fill="#FFF3D6"/><path d="M0 200 120 176 260 200 380 180 480 198V330H0Z" fill="#3E7D45"/><path d="M52 236V166Q82 130 112 166V236ZM356 246V178Q386 142 416 178V246Z" fill="#9AA3B5"/><path d="M82 168V206M68 182H96M386 180V218M372 194H400" stroke="#5A6378" stroke-width="7"/></g>
+      <g transform="translate(240 176)">
+        <path d="M-26 60H-4V128H-26ZM4 60H26V128H4Z" fill="#1F35C9"/><path d="M4 60H26V128H4Z" fill="#17289B"/><path d="M-32 126H-4V140H-32ZM4 126H32V140H4Z" fill="#FFF3D6"/>
+        <path id="ze-braco1" d="M-36 -12-54 0-74 -48-58 -56Z"/><path id="ze-braco2" d="M36 -12 54 0 74 -48 58 -56Z"/><path d="M-74 -48-58 -56-64 -72-80 -64ZM74 -48 58 -56 64 -72 80 -64Z" fill="#D99A6C"/>
+        <path id="ze-camisa" d="M-40 -14H40L32 64H-32Z"/><path d="M0 -14H40L32 64H0Z" fill="#0000001f"/>
+        <path d="M-25 -76H25V-22L14 -12H-14L-25 -22Z" fill="#D99A6C"/><path d="M-28 -80H28V-60H-28ZM-25 -40H25V-22L14 -10H-14L-25 -22Z" fill="#4A2A14"/><path d="M-14 -56H-5V-46H-14ZM5 -56H14V-46H5Z" fill="#fff"/><path d="M-10 -54H-5V-47H-10ZM8 -54H13V-47H8Z" fill="#0B1250"/><path d="M-10 -31H10V-23H-10Z" fill="#fff"/>
+        <g id="ze-chapeu"><path d="M-44 -80H44V-72H-44Z" fill="#8E1F2A"/><path d="M-24 -108H24V-78H-24Z" fill="#B32C39"/><path d="M-24 -88H24V-80H-24Z" fill="#FFC62E"/></g>
+      </g>
+    </svg>
+    <p id="resposta" aria-live="polite">Toque em um pedido e veja a mudança:</p>
+    <div class="pedidos">
+      <button type="button" data-pedido="camisa" aria-pressed="false">Troque a camisa por uma rosa</button>
+      <button type="button" data-pedido="praia" aria-pressed="false">Leve ele para a praia</button>
+      <button type="button" data-pedido="cemiterio" aria-pressed="false">Agora no cemitério</button>
+      <button type="button" data-pedido="chapeu" aria-pressed="false">Coloque um chapéu</button>
+    </div>
+    <small>Demonstração ilustrada. No bônus, o vídeo é em 3D e a IA leva alguns minutos para montar.</small>
+  </div>
+</section>
+
+<!-- ===== DIFERENCIAIS ===== -->
+<section class="professor">
+  <svg viewBox="0 0 300 380" role="img" aria-label="Ilustração do Ceifador acenando">
+    <path d="M76 176 40 210 22 288 46 294 68 232 98 212Z" fill="#33285A"/><path d="M22 288 46 294 42 314 18 308Z" fill="#F3E7C4" stroke="#0B1250" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M222 176 262 146 270 84 246 80 236 128 200 158Z" fill="#251C46"/><path d="M246 80 270 84 274 62 266 40 260 60 256 38 250 58 242 42 240 64Z" fill="#F3E7C4" stroke="#0B1250" stroke-width="4" stroke-linejoin="round"/>
+    <use href="#corpo" x="40" y="160" width="220" height="230"/><use href="#cabeca" x="78" y="28" width="144" height="149"/>
+  </svg>
+  <div>
+    <h2 class="surge">Por que aprender com um professor que já viu o fim de todo mundo</h2>
+    <dl>
+      <div class="surge"><dt>O método saiu de uma página de verdade</dt><dd>O kit abre com o caso da nossa página: o que fizemos, o que funcionou e o que não funcionou.</dd></div>
+      <div class="surge"><dt>Você aprende a mandar na IA</dt><dd>Copiar um pedido resolve hoje. Saber avaliar e corrigir a resposta resolve sempre.</dd></div>
+      <div class="surge"><dt>Ferramentas grátis primeiro</dt><dd>O plano de 7 dias foi escrito para funcionar com planos gratuitos. O e-book separa o que é grátis do que é pago e diz quando vale assinar.</dd></div>
+      <div class="surge"><dt>Nenhuma promessa milagrosa</dt><dd>Milagre é com o andar de cima. Aqui você vê regras, custos e números reais.</dd></div>
+    </dl>
   </div>
 </section>
 <div class="listras"></div>
 
-<section class="final"><div>
-  <h2>Seu primeiro vídeo animado com IA</h2>
-  <p class="preco">R$ 19,90</p>
-  <p>Pagamento único. Precisa de Windows e da assinatura do Claude, paga à parte.</p>
-  <a class="cta" href="https://pay.kiwify.com.br/Kz16vsG">Quero o curso</a>
-</div><img src="ze.png" loading="lazy" alt="Boneco com rosto realista comemorando com a língua para fora"></section>
+<!-- ===== EXEMPLO REAL (no lugar de depoimentos) ===== -->
+<section class="real">
+  <h2 class="surge">Mesma página, mesmo estilo, resultados bem diferentes</h2>
+  <p class="lead surge">Estes são os nossos quatro primeiros Reels. Um passou de 150 mil visualizações e outro ficou perto de 13 mil. O kit ensina a olhar para essa diferença e decidir o próximo vídeo.</p>
+  <ul class="barras" data-olha>
+    <li><span>O Vidro Inquebrável</span><i style="--v:100%">155 mil</i></li>
+    <li><span>O Alfaiate Voador</span><i style="--v:21.4%">33,2 mil</i></li>
+    <li><span>Descarga Humana</span><i style="--v:15.6%">24,2 mil</i></li>
+    <li><span>Santa Ignorância</span><i style="--v:8.2%">12,7 mil</i></li>
+  </ul>
+  <p class="nota">Visualizações no Instagram na virada de 28 para 29/12/2026. No YouTube, a mesma série tinha 85 inscritos com 10 vídeos. Seus números podem ser menores ou maiores.</p>
+</section>
+
+<!-- ===== OFERTA ===== -->
+<section class="oferta" id="oferta">
+  <h2 class="surge">Leve o kit completo e o bônus</h2>
+  <div class="bilhete surge">
+    <div>
+      <h3>Kit Criador IA</h3>
+      <ul><li>E-book com 27 páginas</li><li>Biblioteca com 15 prompts, também em texto para copiar</li><li>Checklist de implementação</li><li>Plano de ação de 7 dias</li></ul>
+      <h3>Bônus: Crie Seu Primeiro Vídeo com o Claude</h3>
+      <ul><li>9 videoaulas curtas</li><li>Guia ilustrado com 27 páginas</li><li>Modelo de vídeo pronto para mudar</li><li>Liberado no 8º dia após a compra</li></ul>
+    </div>
+    <div class="paga">
+      <b>Tudo por</b>
+      <p class="preco">R$ 19,90</p>
+      <p>Você paga uma vez só. Não é mensalidade.</p>
+      <a class="cta" data-compra="oferta" href="https://pay.kiwify.com.br/Kz16vsG">Quero meu kit agora</a>
+      <p class="garantia"><svg viewBox="0 0 42 46" aria-hidden="true"><path d="M21 1 40 8V23C40 34 31 41 21 45 11 41 2 34 2 23V8Z" fill="#2D7A86"/><path d="M12 23 19 30 31 16" fill="none" stroke="#FFF3D6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>7 dias de garantia incondicional.</b> Se não for para você, é só pedir o reembolso nesse prazo.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERGUNTAS ===== -->
+<section class="perguntas" id="perguntas">
+  <div class="intro">
+    <h2>Perguntas antes de apertar o play</h2>
+    <p>Ficou outra dúvida? Chame no <a data-insta="perguntas" href="https://www.instagram.com/1000_maneiras_idiotas/" target="_blank" rel="noopener">Instagram da página</a>.</p>
+  </div>
+  <div id="lista-perguntas">
+    <details open><summary>Vou ganhar dinheiro com certeza?</summary><p>Não, e desconfie de quem disser que sim. O kit ensina a criar conteúdo e mostra os caminhos de renda, com as regras e os custos de cada um. O resultado depende do seu tema, da sua constância e do público.</p></details>
+    <details><summary>Preciso entender de tecnologia?</summary><p>Não. O kit foi escrito para iniciantes e explica cada palavra nova. Se você usa o Instagram e manda mensagens, consegue acompanhar.</p></details>
+    <details><summary>Vou gastar com outras ferramentas?</summary><p>Para o kit, não precisa: o plano de 7 dias usa versões gratuitas, como as do ChatGPT, do Gemini, do Canva e do CapCut. O bônus é diferente e usa uma assinatura paga. Veja a próxima pergunta.</p></details>
+    <details id="requisitos"><summary>O que preciso para usar o bônus?</summary><p>Um computador com Windows, um celular para gravar a voz e a assinatura do Claude, paga à parte. Em 28/12/2026, ela custava R$ 110 por mês, mais impostos, e o plano grátis não serve para esse bônus. Duas aulas extras usam outro serviço pago, o Higgsfield, e são opcionais. Sem isso, você ainda aproveita o kit inteiro.</p></details>
+    <details><summary>Preciso mostrar o rosto?</summary><p>Não. O kit apresenta três jeitos de criar sem aparecer, e o bônus usa um personagem animado.</p></details>
+    <details><summary>Quanto tempo preciso por dia?</summary><p>Entre 1 e 2 horas por dia, durante uma semana. É uma estimativa para quem faz pelo celular. Imagens de IA e animação podem levar mais.</p></details>
+    <details><summary>Quando recebo cada parte?</summary><p>O kit fica disponível assim que a compra é confirmada, e o acesso chega no e-mail que você usar. O bônus é liberado no 8º dia após a compra.</p></details>
+  </div>
+</section>
+<div class="listras"></div>
+
+<!-- ===== CHAMADA FINAL ===== -->
+<section class="final">
+  <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#cabeca"/></svg>
+  <h2 class="surge">Daqui a 7 dias, você pode ter dois vídeos no ar</h2>
+  <p class="lead surge">Ou pode continuar vendo os outros falarem de IA. O primeiro passo leva uma hora: escolher a sua ideia.</p>
+  <a class="cta" data-compra="final" href="https://pay.kiwify.com.br/Kz16vsG">Quero escolher minha ideia hoje</a>
+</section>
 </main>
-<footer><p>Curso independente, sem vínculo com Anthropic (Claude), Higgsfield, YouTube, Instagram ou Kiwify. As marcas pertencem aos seus donos. Os rostos mostrados são de pessoas inventadas.</p><p>Fale com a gente no <a href="https://www.instagram.com/1000_maneiras_idiotas/">Instagram @1000_maneiras_idiotas</a>.</p></footer>
+
+<!-- ===== RODAPÉ ===== -->
+<footer>
+  <p><b>Professor Ceifador</b>, da série 1000 Maneiras Idiotas de Morrer. Contato: <a data-insta="rodape" href="https://www.instagram.com/1000_maneiras_idiotas/" target="_blank" rel="noopener">@1000_maneiras_idiotas</a></p>
+  <p>Este material não garante renda, seguidores nem visualizações. É independente, sem vínculo com Anthropic (Claude), OpenAI, Google, Canva, CapCut, Higgsfield, YouTube, Instagram ou Kiwify. As marcas pertencem aos seus donos.</p>
+  <p>© <span id="ano">2026</span> Professor Ceifador</p>
+</footer>
+
+<!-- ===== BOTÃO DE DÚVIDAS E BARRA DO CELULAR ===== -->
+<a class="duvidas" data-insta="flutuante" href="https://www.instagram.com/1000_maneiras_idiotas/" target="_blank" rel="noopener">
+  <svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#0B1250" stroke-width="2.600"><rect x="3" y="3" width="22" height="22" rx="6"/><circle cx="14" cy="14" r="5"/><circle cx="20" cy="8" r="1" fill="#0B1250"/></svg><span>Tirar dúvidas</span>
+</a>
+<div class="barra"><a class="cta" data-compra="barra-celular" href="https://pay.kiwify.com.br/Kz16vsG">Quero o kit por R$ 19,90</a></div>
+
+<script>
+/* ===== LINKS: para trocar, mude só estas duas linhas ===== */
+const CHECKOUT  = 'https://pay.kiwify.com.br/Kz16vsG';                    // página de pagamento
+const INSTAGRAM = 'https://www.instagram.com/1000_maneiras_idiotas/';     // contato para dúvidas
+
+const todos = s => document.querySelectorAll(s);
+
+/* ===== REGISTRO DE CLIQUES (só funciona quando o Pixel ou o Analytics estiver instalado) ===== */
+function registrar(eventoMeta, eventoGoogle, local){
+  if (window.fbq)  fbq('track', eventoMeta, {content_name: local});
+  if (window.gtag) gtag('event', eventoGoogle, {local: local});
+}
+todos('[data-compra]').forEach(a => { a.href = CHECKOUT;  a.addEventListener('click', () => registrar('Lead', 'generate_lead', a.dataset.compra)); });
+todos('[data-insta]').forEach(a  => { a.href = INSTAGRAM; a.addEventListener('click', () => registrar('Contact', 'contact', a.dataset.insta)); });
+
+/* ===== ANO DO RODAPÉ ===== */
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+
+/* ===== ELEMENTOS QUE SURGEM AO ROLAR ===== */
+const alvos = todos('.surge,[data-olha]');
+if ('IntersectionObserver' in window) {
+  const olho = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); olho.unobserve(e.target); } }), {threshold: .12});
+  alvos.forEach(e => olho.observe(e));
+} else alvos.forEach(e => e.classList.add('visto'));
+
+/* ===== ABRE A RESPOSTA QUANDO O LINK DO BÔNUS É CLICADO ===== */
+todos('a[href="#requisitos"]').forEach(a => a.addEventListener('click', () => document.getElementById('requisitos').open = true));
+
+/* ===== BARRA DO CELULAR: aparece depois do topo ===== */
+const aoRolar = () => document.body.classList.toggle('rolou', scrollY > 620);
+addEventListener('scroll', aoRolar, {passive: true}); aoRolar();
+
+/* ===== CONTADOR DA TV ===== */
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let s = 1; const c = document.getElementById('contador');
+  setInterval(() => { s++; c.textContent = `0:${String(Math.floor(s / 60) % 60).padStart(2, 0)}:${String(s % 60).padStart(2, 0)}`; }, 1000);
+}
+
+/* ===== DEMONSTRAÇÃO DO BÔNUS ===== */
+const estado = {camisa: false, chapeu: false, lugar: 'sala'};
+const falas = {
+  camisa: ['Pronto! Camisa rosa.', 'Voltei a camisa laranja.'], chapeu: ['Chapéu colocado. Ficou chique.', 'Tirei o chapéu.'],
+  praia: ['Ele chegou à praia. Sem protetor solar.', 'De volta para casa.'], cemiterio: ['Pronto. O Ceifador adorou a visita.', 'De volta para casa.']
+};
+todos('[data-pedido]').forEach(b => b.addEventListener('click', () => {
+  const p = b.dataset.pedido; let ligou;
+  if (p === 'camisa' || p === 'chapeu') ligou = estado[p] = !estado[p];
+  else { ligou = estado.lugar !== p; estado.lugar = ligou ? p : 'sala'; }
+  document.querySelector('.cena').style.setProperty('--camisa', estado.camisa ? '#F06BA8' : '#E8622A');
+  document.getElementById('ze-chapeu').classList.toggle('on', estado.chapeu);
+  todos('.lugar').forEach(l => l.classList.toggle('on', l.id === 'lugar-' + estado.lugar));
+  todos('[data-pedido]').forEach(x => x.setAttribute('aria-pressed', x.dataset.pedido === estado.lugar || estado[x.dataset.pedido] === true));
+  document.getElementById('resposta').textContent = falas[p][ligou ? 0 : 1];
+}));
+
+/* ===== PERGUNTAS PARA O GOOGLE: montadas a partir do texto da página ===== */
+const faq = document.createElement('script'); faq.type = 'application/ld+json';
+faq.textContent = JSON.stringify({'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [...todos('#lista-perguntas details')].map(d => ({'@type': 'Question', name: d.querySelector('summary').textContent, acceptedAnswer: {'@type': 'Answer', text: d.querySelector('p').textContent}}))});
+document.head.append(faq);
+</script>
 </body>
 </html>
