@@ -245,11 +245,11 @@ details p{padding:0 40px 22px 0;max-width:66ch}
 footer{background:var(--noite);color:#D5DAFF;padding:44px var(--lado) 120px;font-size:16px;display:grid;gap:14px}
 footer p{max-width:86ch}
 footer button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-.aviso{position:fixed;left:12px;right:12px;bottom:12px;z-index:200;max-width:620px;margin:auto;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:var(--canto);padding:16px 18px;font-size:16px;line-height:1.45;box-shadow:0 10px 30px rgba(11,18,80,.35)}
-.aviso[hidden]{display:none}
-.aviso p{margin:0 0 12px}
-.aviso div{display:flex;gap:10px}
-.aviso button{flex:1;min-height:46px;font:800 16px var(--texto);color:var(--noite);background:#fff;border:2px solid var(--noite);border-radius:10px;cursor:pointer}
+.medicao{position:fixed;left:12px;right:12px;bottom:12px;z-index:200;max-width:620px;margin:auto;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:var(--canto);padding:16px 18px;font-size:16px;line-height:1.45;box-shadow:0 10px 30px rgba(11,18,80,.35)}
+.medicao[hidden]{display:none}
+.medicao p{margin:0 0 12px}
+.medicao div{display:flex;gap:10px}
+.medicao button{flex:1;min-height:46px;font:800 16px var(--texto);color:var(--noite);background:#fff;border:2px solid var(--noite);border-radius:10px;cursor:pointer}
 
 /* ===== BOTÕES FIXOS ===== */
 .duvidas{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:999px;padding:12px;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;transition:transform .25s,background .2s}
@@ -635,7 +635,7 @@ footer button{font:inherit;color:inherit;background:none;border:0;padding:0;text
 </footer>
 
 <!-- ===== AVISO DE PRIVACIDADE ===== -->
-<div class="aviso" id="aviso" role="region" aria-label="Aviso de privacidade" hidden>
+<div class="medicao" id="aviso" role="region" aria-label="Aviso de privacidade" hidden>
   <p>Podemos usar o Pixel da Meta para medir visitas e melhorar nossos anúncios? <a href="#privacidade">Saiba mais</a></p>
   <div><button type="button" data-medicao="nao">Recusar</button><button type="button" data-medicao="sim">Aceitar</button></div>
 </div>
