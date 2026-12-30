@@ -25,9 +25,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
 
-<!-- ===== PIXEL DO META (desligado) =====
-     Quando tiver o Pixel, copie o código no Gerenciador de Eventos da Meta
-     e cole logo abaixo desta linha. Os cliques nos botões já são registrados sozinhos. -->
+<!-- ===== PIXEL DO META =====
+     Só liga no site publicado e depois que a pessoa toca em "Aceitar". -->
+<script>
+const PIXEL = '1499006752411176', SITE = 'professorceifador.github.io';
+function ligaPixel(){
+  if (window.fbq || location.hostname !== SITE) return;
+  const f = window.fbq = function(){ f.callMethod ? f.callMethod.apply(f, arguments) : f.queue.push(arguments); };
+  window._fbq = f; f.push = f; f.loaded = true; f.version = '2.0'; f.queue = [];
+  const e = document.createElement('script'); e.async = true; e.src = 'https://connect.facebook.net/en_US/fbevents.js'; document.head.append(e);
+  fbq('init', PIXEL); fbq('track', 'PageView');
+}
+const escolha = { ler(){ try { return localStorage.getItem('medicao'); } catch { return null; } }, gravar(v){ try { localStorage.setItem('medicao', v); } catch {} } };
+if (escolha.ler() === 'sim') ligaPixel();
+</script>
 
 <!-- ===== GOOGLE ANALYTICS (desligado) =====
      Quando tiver o GA4, copie a "tag do Google" (começa com G-) no Analytics
@@ -233,6 +244,12 @@ details p{padding:0 40px 22px 0;max-width:66ch}
 .final .lead{margin:22px 0 34px}
 footer{background:var(--noite);color:#D5DAFF;padding:44px var(--lado) 120px;font-size:16px;display:grid;gap:14px}
 footer p{max-width:86ch}
+footer button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.aviso{position:fixed;left:12px;right:12px;bottom:12px;z-index:200;max-width:620px;margin:auto;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:var(--canto);padding:16px 18px;font-size:16px;line-height:1.45;box-shadow:0 10px 30px rgba(11,18,80,.35)}
+.aviso[hidden]{display:none}
+.aviso p{margin:0 0 12px}
+.aviso div{display:flex;gap:10px}
+.aviso button{flex:1;min-height:46px;font:800 16px var(--texto);color:var(--noite);background:#fff;border:2px solid var(--noite);border-radius:10px;cursor:pointer}
 
 /* ===== BOTÕES FIXOS ===== */
 .duvidas{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;background:#fff;color:var(--noite);border:3px solid var(--noite);border-radius:999px;padding:12px;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;transition:transform .25s,background .2s}
@@ -613,8 +630,15 @@ footer p{max-width:86ch}
 <footer>
   <p><b>Professor Ceifador</b>, da série 1000 Maneiras Idiotas de Morrer. Contato: <a data-insta="rodape" href="https://www.instagram.com/1000_maneiras_idiotas/" target="_blank" rel="noopener">@1000_maneiras_idiotas</a></p>
   <p>Este material não garante renda, seguidores nem visualizações. É independente, sem vínculo com Anthropic (Claude), OpenAI, Google, Canva, CapCut, Higgsfield, YouTube, Instagram ou Kiwify. As marcas pertencem aos seus donos.</p>
+  <p id="privacidade"><b>Privacidade:</b> se você aceitar, usamos o Pixel da Meta (Facebook e Instagram) para medir visitas e cliques e melhorar nossos anúncios. A Meta recebe dados como endereço IP, tipo de aparelho e páginas vistas. Sem o seu aceite, ele não é carregado. O pagamento é feito na Kiwify, que tem a própria política de privacidade. Dúvidas: fale com a gente pelo Instagram. <button type="button" id="rever">Mudar minha escolha</button></p>
   <p>© <span id="ano">2026</span> Professor Ceifador</p>
 </footer>
+
+<!-- ===== AVISO DE PRIVACIDADE ===== -->
+<div class="aviso" id="aviso" role="region" aria-label="Aviso de privacidade" hidden>
+  <p>Podemos usar o Pixel da Meta para medir visitas e melhorar nossos anúncios? <a href="#privacidade">Saiba mais</a></p>
+  <div><button type="button" data-medicao="nao">Recusar</button><button type="button" data-medicao="sim">Aceitar</button></div>
+</div>
 
 <!-- ===== BOTÃO DE DÚVIDAS E BARRA DO CELULAR ===== -->
 <a class="duvidas" data-insta="flutuante" href="https://www.instagram.com/1000_maneiras_idiotas/" target="_blank" rel="noopener">
@@ -634,8 +658,17 @@ function registrar(eventoMeta, eventoGoogle, local){
   if (window.fbq)  fbq('track', eventoMeta, {content_name: local});
   if (window.gtag) gtag('event', eventoGoogle, {local: local});
 }
-todos('[data-compra]').forEach(a => { a.href = CHECKOUT;  a.addEventListener('click', () => registrar('Lead', 'generate_lead', a.dataset.compra)); });
+/* leva a origem do anúncio (utm) até a Kiwify, para saber de onde veio a venda */
+const utm = [...new URLSearchParams(location.search)].filter(([k]) => k.startsWith('utm_'));
+const COMPRA = CHECKOUT + (utm.length ? '?' + new URLSearchParams(utm) : '');
+todos('[data-compra]').forEach(a => { a.href = COMPRA;  a.addEventListener('click', () => registrar('Lead', 'generate_lead', a.dataset.compra)); });
 todos('[data-insta]').forEach(a  => { a.href = INSTAGRAM; a.addEventListener('click', () => registrar('Contact', 'contact', a.dataset.insta)); });
+
+/* ===== ESCOLHA DE PRIVACIDADE ===== */
+const aviso = document.getElementById('aviso');
+aviso.hidden = escolha.ler() !== null;
+todos('[data-medicao]').forEach(b => b.addEventListener('click', () => { const antes = escolha.ler(); escolha.gravar(b.dataset.medicao); aviso.hidden = true; if (b.dataset.medicao === 'sim') ligaPixel(); else if (antes === 'sim') location.reload(); }));
+document.getElementById('rever').addEventListener('click', () => { aviso.hidden = false; });
 
 /* ===== ANO DO RODAPÉ ===== */
 document.getElementById('ano').textContent = new Date().getFullYear();
